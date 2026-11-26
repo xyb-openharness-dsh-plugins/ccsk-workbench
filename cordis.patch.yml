@@ -1,0 +1,5 @@
+- insert:
+    - id: ccsk-main
+      name: "@xyb-community/ccsk-workbench"
+      config:
+        root: !!js dshHomePath('ccsk')

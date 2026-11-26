@@ -1,0 +1,19 @@
+{
+  "packageName": "@xyb-community/ccsk-workbench",
+  "title": "小清肾宝 · 肾透明细胞肉瘤工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/ccsk-workbench",
+  "description": "面向儿童肾透明细胞肉瘤（CCSK）患儿家庭及儿童肿瘤随访的全周期个人健康工作台",
+  "slug": "ccsk-workbench",
+  "targetUsers": "肾透明细胞肉瘤（CCSK）患儿家长、儿童肾脏肿瘤专科随访医师",
+  "scenario": "BCOR-ITD / YWHAE::NUTM2 分子确诊、COG AREN0321 Regimen I / SIOP UMBRELLA 方案、骨与脑实质转移防线及孤立肾终身保护随访",
+  "completion": "首诊与分子分期原话、CCSK 全景看板、9大指标分组追踪（含5点一图秀与离散散点）、肾切除/化疗放疗记录与临床试验精准匹配",
+  "coreFlow": [
+    "建档/导入",
+    "BCOR-ITD 与 COG/SIOP 分期原话",
+    "骨脑转移防线与孤立肾一图秀",
+    "肾切除/Regimen I/放疗记录",
+    "临床试验与科普"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.68
+}
